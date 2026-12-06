@@ -48,9 +48,7 @@ void GetMapsFromApi(Mode mode) {
 
     trace("getting " + modeName + " maps from API...");
 
-    Meta::PluginCoroutine@ coro = startnew(NandoRequestWait);
-    while (coro.IsRunning())
-        yield();
+    NandoRequestWait();
 
     Net::HttpRequest@ req = NadeoServices::Get(
         audienceLive,
@@ -205,9 +203,7 @@ void GetMapInfoFromApi(Mode mode) {
                 break;
         }
 
-        Meta::PluginCoroutine@ coro = startnew(NandoRequestWait);
-        while (coro.IsRunning())
-            yield();
+        NandoRequestWait();
 
         trace("getting " + modeName + " map info from API (" + (index + 1) + "/" + mapsStillNeedInfo.Length + ")");
 
