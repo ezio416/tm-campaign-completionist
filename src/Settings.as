@@ -58,12 +58,12 @@ enum Season {  // update every season
     Fall_2024
 }
 
-[Setting category="General" name="Season to show" description="Tracks of the Day are categorized into 3-month periods which may differ slightly from the time periods of Nadeo Campaigns. Does nothing for Starter Access"]
+[Setting hidden category="General" name="Season to show" description="Tracks of the Day are categorized into 3-month periods which may differ slightly from the time periods of Nadeo Campaigns. Does nothing for Starter Access"]
 Season S_Season = Season::All;
 Season lastSeason = S_Season;
 
-[Setting category="General" name="Show 'Season' menu" description="Does nothing for Starter Access"]
-bool S_MenuSeason = true;
+[Setting hidden category="General" name="Show 'Season' menu" description="Does nothing for Starter Access"]
+bool S_MenuSeason = false;
 
 enum CampaignSeries {
     All,
