@@ -2,7 +2,7 @@
 name = "Campaign Completionist"
 author = "Ezio"
 category = "Race"
-version = "1.10.2"
+version = "1.10.3"
 
 [script]
 dependencies = [ "NadeoServices" ]
