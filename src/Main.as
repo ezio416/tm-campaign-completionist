@@ -304,7 +304,7 @@ void RenderMenu() {
         if (nextMap !is null)
             ClickAction(false, nextMapBookmarked, nextMap.uid);
 
-        UI::BeginDisabled(gettingNow);
+        UI::BeginDisabled(gettingNow or nextMap is null);
         if (UI::MenuItem(Icons::Refresh + " Check Next Map Again")) {
             startnew(CoroutineFunc(nextMap.GetPBForceAsync));
             SetNextMapAsync();
