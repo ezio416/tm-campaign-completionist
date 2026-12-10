@@ -115,7 +115,7 @@ class Map {
             return;
         }
 
-        if (myTime == 0)
+        if (useCache and myTime == 0)
             return;  // will only be 0 if we already checked via API, so don't check again
 
         trace("getting api pb for " + nameQuoted);
